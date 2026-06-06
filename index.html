@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Posts</title>
+</head>
+<body>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Name">
+        <textarea name="content" placeholder="Write post"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    {% for post in posts %}
+        <div>{{ post[1] }} - {{ post[2] }}</div>
+    {% endfor %}
+
+</body>
+</html>
